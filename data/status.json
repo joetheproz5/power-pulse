@@ -1,49 +1,27 @@
 {
-  "generatedAt": "2026-12-01T04:58:34.717Z",
-  "sourceTime": "06:58:02",
-  "temperature": 13.4,
-  "humidity": 75,
+  "generatedAt": "2026-12-01T23:32:29.435Z",
+  "sourceTime": "01:32:01",
+  "temperature": 14.3,
+  "humidity": 56,
   "timeline": [
     [
       "00:00:03",
-      1,
-      0
-    ],
-    [
-      "00:02:17",
-      1,
-      0
-    ],
-    [
-      "00:02:19",
-      0,
-      0
-    ],
-    [
-      "00:04:02",
-      0,
-      0
-    ],
-    [
-      "00:04:04",
       0,
       1
     ],
     [
-      "06:58:02",
+      "01:32:01",
       0,
       1
     ]
   ],
   "logs": [
-    "EDL turned ON: 12:00 AM Till: 12:02 AM (2M)",
-    "GEN turned OFF: 12:02 AM Till: 12:04 AM (2M)",
-    "GEN turned ON: 12:04 AM Till: 06:58 AM (6H54M)"
+    "GEN turned ON: 12:00 AM Till: 01:32 AM (1H32M)"
   ],
   "month": {
     "label": "December 2026",
-    "edl": 0,
-    "gen": 6.9,
-    "none": 0
+    "edl": 4.1,
+    "gen": 21.3,
+    "none": 0.1
   }
 }
