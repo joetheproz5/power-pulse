@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T01:05:28.187Z",
-  "sourceTime": "03:05:02",
-  "temperature": 6.6,
-  "humidity": 64,
+  "generatedAt": "2026-12-09T12:38:52.903Z",
+  "sourceTime": "14:38:02",
+  "temperature": 10.6,
+  "humidity": 74,
   "timeline": [
     [
       "00:00:03",
@@ -10,18 +10,84 @@
       1
     ],
     [
-      "03:05:02",
+      "07:20:02",
+      0,
+      1
+    ],
+    [
+      "07:20:04",
+      0,
+      0
+    ],
+    [
+      "07:25:02",
+      0,
+      0
+    ],
+    [
+      "07:25:04",
+      0,
+      1
+    ],
+    [
+      "08:03:46",
+      0,
+      1
+    ],
+    [
+      "08:03:48",
+      1,
+      1
+    ],
+    [
+      "08:04:02",
+      1,
+      1
+    ],
+    [
+      "08:04:04",
+      1,
+      0
+    ],
+    [
+      "10:02:20",
+      1,
+      0
+    ],
+    [
+      "10:02:22",
+      0,
+      0
+    ],
+    [
+      "10:04:01",
+      0,
+      0
+    ],
+    [
+      "10:04:03",
+      0,
+      1
+    ],
+    [
+      "14:38:02",
       0,
       1
     ]
   ],
   "logs": [
-    "GEN turned ON: 12:00 AM Till: 03:05 AM (3H5M)"
+    "GEN turned ON: 12:00 AM Till: 07:20 AM (7H20M)",
+    "GEN turned OFF: 07:20 AM Till: 07:25 AM (5M)",
+    "GEN turned ON: 07:25 AM Till: 08:03 AM (38M)",
+    "EDL turned ON: 08:03 AM Till: 08:04 AM (1M)",
+    "EDL turned ON: 08:04 AM Till: 10:02 AM (1H58M)",
+    "GEN turned OFF: 10:02 AM Till: 10:04 AM (2M)",
+    "GEN turned ON: 10:04 AM Till: 02:38 PM (4H34M)"
   ],
   "month": {
     "label": "December 2026",
-    "edl": 36.6,
-    "gen": 157.4,
-    "none": 0.9
+    "edl": 38.6,
+    "gen": 166.9,
+    "none": 1
   }
 }
