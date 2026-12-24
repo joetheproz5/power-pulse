@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T07:53:24.114Z",
-  "sourceTime": "09:53:02",
-  "temperature": 24.1,
-  "humidity": 29,
+  "generatedAt": "2026-12-24T15:10:27.412Z",
+  "sourceTime": "17:10:02",
+  "temperature": 22.5,
+  "humidity": 42,
   "timeline": [
     [
       "08:00:23",
@@ -25,7 +25,67 @@
       0
     ],
     [
-      "09:53:02",
+      "10:00:26",
+      1,
+      0
+    ],
+    [
+      "10:00:28",
+      0,
+      0
+    ],
+    [
+      "10:02:02",
+      0,
+      0
+    ],
+    [
+      "10:02:04",
+      0,
+      1
+    ],
+    [
+      "10:25:02",
+      0,
+      1
+    ],
+    [
+      "10:25:04",
+      0,
+      0
+    ],
+    [
+      "10:30:02",
+      0,
+      0
+    ],
+    [
+      "10:30:04",
+      0,
+      1
+    ],
+    [
+      "16:08:06",
+      0,
+      1
+    ],
+    [
+      "16:08:08",
+      1,
+      1
+    ],
+    [
+      "16:09:02",
+      1,
+      1
+    ],
+    [
+      "16:09:04",
+      1,
+      0
+    ],
+    [
+      "17:10:02",
       1,
       0
     ]
@@ -33,12 +93,18 @@
   "logs": [
     "GEN turned ON: 08:00 AM Till: 08:00 AM ()",
     "EDL turned ON: 08:01 AM Till: 08:01 AM ()",
-    "EDL turned ON: 09:53 AM\t\t\t\t\t\t\n\n\n\t\t\t\t\t\n\n\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t&#9664;\n\t\t\t\t\t\tDecember 2026 statistics\n\t\t\t\t\t\t\t\t\t\t\t\t\t&#9654;\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tEDL total Hours: 125.3 Hours."
+    "EDL turned ON: 10:00 AM Till: 10:00 AM ()",
+    "GEN turned OFF: 10:02 AM Till: 10:02 AM ()",
+    "GEN turned ON: 10:25 AM Till: 10:25 AM ()",
+    "GEN turned OFF: 10:30 AM Till: 10:30 AM ()",
+    "GEN turned ON: 04:08 PM Till: 04:08 PM ()",
+    "EDL turned ON: 04:09 PM Till: 04:09 PM ()",
+    "EDL turned ON: 05:10 PM\t\t\t\t\t\t\n\n\n\t\t\t\t\t\n\n\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t&#9664;\n\t\t\t\t\t\tDecember 2026 statistics\n\t\t\t\t\t\t\t\t\t\t\t\t\t&#9654;\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tEDL total Hours: 126.4 Hours."
   ],
   "month": {
     "label": "December 2026",
-    "edl": 125.3,
-    "gen": 409.3,
-    "none": 2.8
+    "edl": 126.4,
+    "gen": 415.4,
+    "none": 2.9
   }
 }
