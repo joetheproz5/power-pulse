@@ -1,22 +1,44 @@
 {
-  "generatedAt": "2026-12-24T01:42:46.955Z",
-  "sourceTime": "03:42:02",
-  "temperature": 18.2,
-  "humidity": 30,
+  "generatedAt": "2026-12-24T07:53:24.114Z",
+  "sourceTime": "09:53:02",
+  "temperature": 24.1,
+  "humidity": 29,
   "timeline": [
     [
-      "03:42:02",
+      "08:00:23",
       0,
       1
+    ],
+    [
+      "08:00:25",
+      1,
+      1
+    ],
+    [
+      "08:01:02",
+      1,
+      1
+    ],
+    [
+      "08:01:04",
+      1,
+      0
+    ],
+    [
+      "09:53:02",
+      1,
+      0
     ]
   ],
   "logs": [
-    "GEN turned ON: 03:42 AM\t\t\t\t\t\t\n\n\n\t\t\t\t\t\n\n\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t&#9664;\n\t\t\t\t\t\tDecember 2026 statistics\n\t\t\t\t\t\t\t\t\t\t\t\t\t&#9654;\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tEDL total Hours: 123.4 Hours."
+    "GEN turned ON: 08:00 AM Till: 08:00 AM ()",
+    "EDL turned ON: 08:01 AM Till: 08:01 AM ()",
+    "EDL turned ON: 09:53 AM\t\t\t\t\t\t\n\n\n\t\t\t\t\t\n\n\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t&#9664;\n\t\t\t\t\t\tDecember 2026 statistics\n\t\t\t\t\t\t\t\t\t\t\t\t\t&#9654;\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tEDL total Hours: 125.3 Hours."
   ],
   "month": {
     "label": "December 2026",
-    "edl": 123.4,
-    "gen": 405,
+    "edl": 125.3,
+    "gen": 409.3,
     "none": 2.8
   }
 }
