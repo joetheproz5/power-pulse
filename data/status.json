@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T08:50:07.909Z",
-  "sourceTime": "10:50:02",
-  "temperature": 12.7,
-  "humidity": 85,
+  "generatedAt": "2026-12-29T16:49:10.127Z",
+  "sourceTime": "18:49:01",
+  "temperature": 12,
+  "humidity": 86,
   "timeline": [
     [
       "00:00:02",
@@ -50,7 +50,87 @@
       1
     ],
     [
-      "10:50:02",
+      "15:17:23",
+      0,
+      1
+    ],
+    [
+      "15:17:25",
+      1,
+      1
+    ],
+    [
+      "15:18:02",
+      1,
+      1
+    ],
+    [
+      "15:18:04",
+      1,
+      0
+    ],
+    [
+      "16:03:03",
+      1,
+      0
+    ],
+    [
+      "16:03:05",
+      0,
+      0
+    ],
+    [
+      "16:04:02",
+      0,
+      0
+    ],
+    [
+      "16:04:04",
+      0,
+      1
+    ],
+    [
+      "17:57:00",
+      0,
+      1
+    ],
+    [
+      "17:57:02",
+      1,
+      1
+    ],
+    [
+      "17:58:02",
+      1,
+      1
+    ],
+    [
+      "17:58:04",
+      1,
+      0
+    ],
+    [
+      "18:01:18",
+      1,
+      0
+    ],
+    [
+      "18:01:20",
+      0,
+      0
+    ],
+    [
+      "18:03:01",
+      0,
+      0
+    ],
+    [
+      "18:03:03",
+      0,
+      1
+    ],
+    [
+      "18:49:01",
       0,
       1
     ]
@@ -60,12 +140,20 @@
     "EDL turned ON: 04:00 AM Till: 04:01 AM (1M)",
     "EDL turned ON: 04:01 AM Till: 05:59 AM (1H58M)",
     "GEN turned OFF: 05:59 AM Till: 06:01 AM (2M)",
-    "GEN turned ON: 06:01 AM Till: 10:50 AM (4H49M)"
+    "GEN turned ON: 06:01 AM Till: 03:17 PM (9H16M)",
+    "EDL turned ON: 03:17 PM Till: 03:18 PM (1M)",
+    "EDL turned ON: 03:18 PM Till: 04:03 PM (45M)",
+    "GEN turned OFF: 04:03 PM Till: 04:04 PM (1M)",
+    "GEN turned ON: 04:04 PM Till: 05:57 PM (1H53M)",
+    "EDL turned ON: 05:57 PM Till: 05:58 PM (1M)",
+    "EDL turned ON: 05:58 PM Till: 06:01 PM (3M)",
+    "GEN turned OFF: 06:01 PM Till: 06:03 PM (2M)",
+    "GEN turned ON: 06:03 PM Till: 06:49 PM (46M)"
   ],
   "month": {
     "label": "December 2026",
-    "edl": 147.4,
-    "gen": 507.4,
+    "edl": 148.2,
+    "gen": 514.6,
     "none": 3.5
   }
 }
