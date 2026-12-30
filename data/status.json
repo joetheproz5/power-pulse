@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T22:28:11.451Z",
-  "sourceTime": "00:28:02",
-  "temperature": 11.7,
-  "humidity": 88,
+  "generatedAt": "2026-12-30T02:54:15.389Z",
+  "sourceTime": "04:54:02",
+  "temperature": 11.3,
+  "humidity": 91,
   "timeline": [
     [
       "00:00:02",
@@ -30,7 +30,87 @@
       1
     ],
     [
-      "00:28:02",
+      "00:58:43",
+      0,
+      1
+    ],
+    [
+      "00:58:45",
+      1,
+      1
+    ],
+    [
+      "00:59:02",
+      1,
+      1
+    ],
+    [
+      "00:59:04",
+      1,
+      0
+    ],
+    [
+      "02:24:52",
+      1,
+      0
+    ],
+    [
+      "02:24:54",
+      0,
+      0
+    ],
+    [
+      "02:26:01",
+      0,
+      0
+    ],
+    [
+      "02:26:03",
+      0,
+      1
+    ],
+    [
+      "03:20:03",
+      0,
+      1
+    ],
+    [
+      "03:20:05",
+      1,
+      1
+    ],
+    [
+      "03:21:01",
+      1,
+      1
+    ],
+    [
+      "03:21:03",
+      1,
+      0
+    ],
+    [
+      "04:41:50",
+      1,
+      0
+    ],
+    [
+      "04:41:52",
+      0,
+      0
+    ],
+    [
+      "04:43:01",
+      0,
+      0
+    ],
+    [
+      "04:43:03",
+      0,
+      1
+    ],
+    [
+      "04:54:02",
       0,
       1
     ]
@@ -38,12 +118,20 @@
   "logs": [
     "EDL turned ON: 12:00 AM Till: 12:04 AM (4M)",
     "GEN turned OFF: 12:04 AM Till: 12:06 AM (2M)",
-    "GEN turned ON: 12:06 AM Till: 12:28 AM (22M)"
+    "GEN turned ON: 12:06 AM Till: 12:58 AM (52M)",
+    "EDL turned ON: 12:58 AM Till: 12:59 AM (1M)",
+    "EDL turned ON: 12:59 AM Till: 02:24 AM (1H25M)",
+    "GEN turned OFF: 02:24 AM Till: 02:26 AM (2M)",
+    "GEN turned ON: 02:26 AM Till: 03:20 AM (54M)",
+    "EDL turned ON: 03:20 AM Till: 03:21 AM (1M)",
+    "EDL turned ON: 03:21 AM Till: 04:41 AM (1H20M)",
+    "GEN turned OFF: 04:41 AM Till: 04:43 AM (2M)",
+    "GEN turned ON: 04:43 AM Till: 04:54 AM (11M)"
   ],
   "month": {
     "label": "December 2026",
-    "edl": 151.3,
-    "gen": 517,
-    "none": 3.5
+    "edl": 154.1,
+    "gen": 518.6,
+    "none": 3.6
   }
 }
