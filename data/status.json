@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T22:56:11.477Z",
-  "sourceTime": "00:56:02",
-  "temperature": 8.5,
-  "humidity": 76,
+  "generatedAt": "2026-12-31T03:22:16.238Z",
+  "sourceTime": "05:22:01",
+  "temperature": 8.9,
+  "humidity": 67,
   "timeline": [
     [
       "00:00:02",
@@ -10,18 +10,18 @@
       1
     ],
     [
-      "00:56:02",
+      "05:22:01",
       0,
       1
     ]
   ],
   "logs": [
-    "GEN turned ON: 12:00 AM Till: 12:56 AM (56M)"
+    "GEN turned ON: 12:00 AM Till: 05:22 AM (5H22M)"
   ],
   "month": {
     "label": "December 2026",
     "edl": 158.2,
-    "gen": 534.5,
+    "gen": 538.9,
     "none": 3.7
   }
 }
