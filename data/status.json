@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:55:38.811Z",
-  "sourceTime": "01:55:02",
-  "temperature": 8.2,
-  "humidity": 73,
+  "generatedAt": "2027-01-01T04:57:55.947Z",
+  "sourceTime": "06:57:02",
+  "temperature": 8.1,
+  "humidity": 62,
   "timeline": [
     [
       "00:00:02",
@@ -10,18 +10,40 @@
       1
     ],
     [
-      "01:55:02",
+      "06:08:18",
       0,
       1
+    ],
+    [
+      "06:08:20",
+      1,
+      1
+    ],
+    [
+      "06:09:02",
+      1,
+      1
+    ],
+    [
+      "06:09:04",
+      1,
+      0
+    ],
+    [
+      "06:57:02",
+      1,
+      0
     ]
   ],
   "logs": [
-    "GEN turned ON: 12:00 AM Till: 01:55 AM (1H55M)"
+    "GEN turned ON: 12:00 AM Till: 06:08 AM (6H8M)",
+    "EDL turned ON: 06:08 AM Till: 06:09 AM (1M)",
+    "EDL turned ON: 06:09 AM Till: 06:57 AM (48M)"
   ],
   "month": {
     "label": "January 2027",
-    "edl": 0,
-    "gen": 1.9,
+    "edl": 0.8,
+    "gen": 6.2,
     "none": 0
   }
 }
